@@ -1,0 +1,19 @@
+This project is developed to create a simple calculator using Python functions.
+
+The system allows users to perform different arithmetic operations through a simple menu interface.
+
+Users can enter two numbers to perform basic mathematical calculations.
+
+The calculator allows adding two numbers to obtain their sum.
+
+It also supports subtracting one number from another.
+
+The program performs multiplication to calculate the product of two numbers.
+
+The calculator can divide one number by another and handles division by zero.
+
+Users can select the desired arithmetic operation from the menu.
+
+The menu is displayed repeatedly until the user chooses the exit option.
+
+This project helps in understanding Python functions, arithmetic operators, user input, loops, and conditional statements.
